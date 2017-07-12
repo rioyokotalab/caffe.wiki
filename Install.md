@@ -1,5 +1,8 @@
+```
 cd nv_caffe_home
+```
 
+```
 rm -rf build
 mkdir build
 cd build
@@ -33,3 +36,4 @@ CMAKE_PREFIX_PATH=$PREFIX_PATH cmake \
 .. | tee configure.log
 
 make -j 248 all && make -j 248 test && make install
+```
